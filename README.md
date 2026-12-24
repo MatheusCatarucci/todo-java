@@ -1,9 +1,3 @@
-<h1 align="center">📋 Todo List Java</h1>
-
-<p align="center">
-  <b>Gerenciador de tarefas em linha de comando (CLI) desenvolvido em Java puro, com arquitetura em camadas.</b>
-</p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Java-25-orange?logo=java&logoColor=white" alt="Java 25"/>
   <img src="https://img.shields.io/badge/Maven-3.x-red?logo=apache-maven&logoColor=white" alt="Maven"/>
@@ -12,29 +6,35 @@
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"/>
 </p>
 
----
+<h1 align="center">Todo List Java</h1>
 
-## 📖 Sobre o projeto
-
-O **Todo List Java** é uma aplicação de terminal para gerenciamento de tarefas. O objetivo é demonstrar boas práticas de orientação a objetos, separação de responsabilidades e camadas bem definidas (Model, Service e Menu/CLI).
-
-Você pode **adicionar, listar, concluir e remover tarefas** através de um menu interativo no console.
+<p align="center">
+  <b>Gerenciador de tarefas em linha de comando (CLI) desenvolvido em Java puro, com arquitetura em camadas.</b>
+</p>
 
 ---
 
-## 🚀 Funcionalidades
+## Sobre o projeto
 
-| Funcionalidade | Descrição |
+O **Todo List Java** é uma aplicação de terminal para gerenciamento de tarefas. O objetivo e demonstrar boas praticas de orientacao a objetos, separacao de responsabilidades e camadas bem definidas (Model, Service e Menu/CLI).
+
+Voce pode adicionar, listar, concluir e remover tarefas atraves de um menu interativo no console.
+
+---
+
+## Funcionalidades
+
+| Funcionalidade | Descricao |
 |----------------|-----------|
-| ✅ Adicionar tarefa | Cadastra uma nova tarefa com nome e status inicial |
-| 📋 Listar tarefas | Exibe todas as tarefas cadastradas |
-| ✔️ Concluir tarefa | Marca uma tarefa como concluída |
-| 🗑️ Remover tarefa | Exclui uma tarefa da lista |
-| 🚪 Sair | Encerra a aplicação com mensagem amigável |
+| Adicionar tarefa | Cadastra uma nova tarefa com nome e status inicial |
+| Listar tarefas | Exibe todas as tarefas cadastradas |
+| Concluir tarefa | Marca uma tarefa como concluida |
+| Remover tarefa | Exclui uma tarefa da lista |
+| Sair | Encerra a aplicacao com mensagem amigavel |
 
 ---
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 O projeto segue uma arquitetura simples em camadas:
 
@@ -55,56 +55,56 @@ graph TD
 ```
 todo/
 ├── src/main/java/br/com/todolist/
-│   ├── Main.java          # Ponto de entrada da aplicação
+│   ├── Main.java          # Ponto de entrada da aplicacao
 │   ├── menu/
 │   │   └── Menu.java      # Interface de linha de comando (CLI)
 │   ├── model/
-│   │   └── Tarefa.java    # Entidade de domínio (Model)
+│   │   └── Tarefa.java    # Entidade de dominio (Model)
 │   └── service/
-│       └── TarefaService.java  # Regras de negócio (Service)
+│       └── TarefaService.java  # Regras de negocio (Service)
 ```
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
-<table>
+<table align="center">
   <tr>
     <td>Tecnologia</td>
-    <td>Versão</td>
+    <td>Versao</td>
     <td>Uso</td>
   </tr>
   <tr>
     <td><b>Java</b></td>
     <td>25</td>
-    <td>Linguagem de programação</td>
+    <td>Linguagem de programacao</td>
   </tr>
   <tr>
     <td><b>Maven</b></td>
     <td>3.x</td>
-    <td>Gerenciador de dependências e build</td>
+    <td>Gerenciador de dependencias e build</td>
   </tr>
   <tr>
     <td><b>JUnit</b></td>
     <td>5.x</td>
-    <td>Testes unitários (opcional)</td>
+    <td>Testes unitarios (opcional)</td>
   </tr>
 </table>
 
 ---
 
-## ⚙️ Pré-requisitos
+## Pre-requisitos
 
-Antes de começar, certifique-se de ter instalado:
+Antes de comecar, certifique-se de ter instalado:
 
 - [Java JDK 25+](https://www.oracle.com/java/technologies/downloads/)
 - [Maven](https://maven.apache.org/) (opcional, para build automatizado)
 
 ---
 
-## 📦 Instalação
+## Instalacao
 
-Clone o repositório:
+Clone o repositorio:
 
 ```bash
 git clone https://github.com/seu-usuario/todo-java.git
@@ -125,7 +125,7 @@ javac -d out todo/src/main/java/br/com/todolist/*.java todo/src/main/java/br/com
 
 ---
 
-## ▶️ Como usar
+## Como usar
 
 ### Executando com Maven
 
@@ -143,7 +143,7 @@ java -cp out br.com.todolist.Main
 
 ```
 ===== TODO LIST =====
-Aplicação iniciada!
+Aplicacao iniciada!
 
 1 - Adicionar tarefas
 2 - Listar tarefas
@@ -151,14 +151,14 @@ Aplicação iniciada!
 4 - Remover tarefas
 0 - Sair
 
-Escolha uma opção: 1
+Escolha uma opcao: 1
 Nome da tarefa: Estudar Java
 Tarefa Estudar Java adicionada com sucesso!
 ```
 
 ---
 
-## 📁 Estrutura de pastas
+## Estrutura de pastas
 
 ```
 todo-java/
@@ -185,28 +185,28 @@ todo-java/
 
 ---
 
-## 🤝 Contribuição
+## Contribuicao
 
-Contribuições são sempre bem-vindas! Para contribuir:
+Contribuicoes sao sempre bem-vindas. Para contribuir:
 
-1. Faça um **fork** do projeto
+1. Faca um fork do projeto
 2. Crie uma branch com sua feature: `git checkout -b feature/minha-feature`
-3. Commit suas mudanças: `git commit -m 'feat: adiciona minha feature'`
+3. Commit suas mudancas: `git commit -m 'feat: adiciona minha feature'`
 4. Push para a branch: `git push origin feature/minha-feature`
-5. Abra um **Pull Request**
+5. Abra um Pull Request
 
 ---
 
-## 📄 Licença
+## Licenca
 
-Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto esta sob a licenca MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
-## 👤 Autor
+## Autor
 
-Desenvolvido por **Matheus**.
+Desenvolvido por Matheus.
 
 <p align="center">
-  <b>⭐ Se este projeto te ajudou, deixe uma estrela!</b>
+  <b>Se este projeto te ajudou, deixe uma estrela.</b>
 </p>
