@@ -1,7 +1,3 @@
-package br.com.todolist.service;
-
-import br.com.todolist.model.Tarefa;
-
 import java.util.ArrayList;
 import java.util.List;
 

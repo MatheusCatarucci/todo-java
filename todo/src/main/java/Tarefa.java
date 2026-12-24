@@ -1,5 +1,3 @@
-package br.com.todolist.model;
-
 public class Tarefa {
     private String nome;
     private boolean status;
@@ -8,7 +6,7 @@ public class Tarefa {
         this.nome = nome;
         // status representa se a tarefa já foi concluída
         // true -> Já foi concluída
-        // false -> Não foi conluída
+        // false -> Não foi concluída
         this.status = status;
     }
 
@@ -20,7 +18,7 @@ public class Tarefa {
         return status;
     }
 
-    public void finalizardTarefa() {
+    public void finalizarTarefa() {
         this.status = true;
     }
 

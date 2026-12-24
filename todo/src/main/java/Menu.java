@@ -1,9 +1,3 @@
-package br.com.todolist.menu;
-
-
-import br.com.todolist.model.Tarefa;
-import br.com.todolist.service.TarefaService;
-
 import java.util.List;
 import java.util.Scanner;
 
